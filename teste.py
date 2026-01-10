@@ -62,8 +62,8 @@ def main():
     dispositivos = listar_dispositivos()
 
     if not dispositivos:
-        print("Nenhum dispositivo detectado.")
-        print("Conecte o celular via USB com Depuração USB ativada primeiro.")
+        print("Nenhum dispositivo detectado")
+        print("Conecte o celular via USB com Depuração USB ativada primeiro")
         return
 
     if len(dispositivos) == 1:
@@ -72,7 +72,7 @@ def main():
             print(f"Dispositivo detectado: {serial}")
             iniciar_scrcpy(serial)
         elif status == "unauthorized":
-            print(f"Dispositivo {serial} não autorizado. Aceite a depuração USB no celular.")
+            print(f"Dispositivo {serial} não autorizado. Aceite a depuração USB no celular")
         else:
             print(f"Dispositivo {serial} está em estado {status}.")
         return
@@ -89,7 +89,7 @@ def main():
             if status == "device":
                 iniciar_scrcpy(serial)
             elif status == "unauthorized":
-                print(f"Dispositivo {serial} não autorizado. Aceite a depuração USB no celular.")
+                print(f"Dispositivo {serial} não autorizado aceite a depuração USB no celular")
             else:                                                                                                                                                                                                                                                                                                   
                 print(f"Dispositivo {serial} está em estado {status}.")
         else:
@@ -99,3 +99,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+#comentario dahora legal
